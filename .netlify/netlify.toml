@@ -1,0 +1,30 @@
+functionsDirectory = "/Users/sk/.gemini/antigravity-ide/scratch/sivakumar-portfolio/netlify/functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "/Users/sk/.gemini/antigravity-ide/scratch/sivakumar-portfolio/dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm run build"
+functions = "/Users/sk/.gemini/antigravity-ide/scratch/sivakumar-portfolio/netlify/functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[functions]
+
+[functions."*"]
